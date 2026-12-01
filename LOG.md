@@ -85,3 +85,13 @@ Sigue: el reto 6 y luego *args y **kwargs.
 - **Qué aprendí:** Function Practice Warmup (lección 56): `lesser_of_two_evens`, `animal_crackers` y `makes_twenty`. `min()` y `max()` son funciones y reciben los valores separados por coma. Con `palabras[0][0]` el primer índice elige la palabra y el segundo la letra, y los dos empiezan en 0. `and`/`or` sirven para preguntas de True/False, no para juntar valores. Un `return` con una comparación ya devuelve True o False sin necesitar `if`.
 - **Qué me trabó:** usé `return a and b` y `max(a or b)` en vez de `min(a, b)` y `max(a, b)`. También me confundí con los índices de `palabras[0][1]` y `palabras[1][0]`.
 - **Qué sigue:** lección 57 (Solutions) si no la terminé, luego lección 58, Level 1 (old_macdonald, master_yoda, almost_there).
+
+## Día 20 · Lun 30 nov 2026 · Proyecto: Cotizador de techos v3
+- **Qué aprendí:** a organizar el cotizador en funciones con def/return, a usar *args para sumar varios costos, **kwargs con .items() para imprimir un resumen, min()/max() para comparar cotizaciones y a devolver True/False directamente con una comparación (es_cara).
+- **Qué me trabó:** confundí .append() (agregar a una lista) con .items() (recorrer un diccionario), y en es_cara escribí la comparación sin el return y luego puse True en lugar del parámetro total.
+- **Qué sigue:** martes 1 dic: repaso de los Warmup, lección 57, ejercicios Level 1 (old_macdonald, master_yoda, almost_there) y lección 58.
+
+## Día 21 · Mar 1 dic 2026 · Funciones: ejercicios Level 1
+- **Qué aprendí:** resolví old_macdonald (cortar con [:3] y [3:], .capitalize() y unir con +), master_yoda (.split() → [::-1] → ' '.join()) y almost_there (abs() para medir distancia y or para combinar dos comparaciones).
+- **Qué me trabó:** escribir valores de prueba dentro de la función ('macdonald', 'I am home', 110) en lugar del parámetro; confundir .split() con .join(); usar and en vez de + para unir textos.
+- **Qué sigue:** lección 58, ejercicios Level 2 (has_33, paper_doll, blackjack, summer_69) y lección 59.
