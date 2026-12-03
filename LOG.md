@@ -95,3 +95,8 @@ Sigue: el reto 6 y luego *args y **kwargs.
 - **Qué aprendí:** resolví old_macdonald (cortar con [:3] y [3:], .capitalize() y unir con +), master_yoda (.split() → [::-1] → ' '.join()) y almost_there (abs() para medir distancia y or para combinar dos comparaciones).
 - **Qué me trabó:** escribir valores de prueba dentro de la función ('macdonald', 'I am home', 110) en lugar del parámetro; confundir .split() con .join(); usar and en vez de + para unir textos.
 - **Qué sigue:** lección 58, ejercicios Level 2 (has_33, paper_doll, blackjack, summer_69) y lección 59.
+
+## Día 22 · Mié 2 dic 2026 · Funciones: ejercicios Level 2
+- **Qué aprendí:** usar nums[i + 1] para mirar al vecino en una lista, armar textos dentro de un for (paper_doll), if/elif/else con varias condiciones (blackjack) y una variable interruptor True/False (summer_69).
+- **Qué me trabó:** confundí nums[-1] (el último) con nums[i + 1] (el siguiente); en summer_69 le asigné números al interruptor en vez de True/False.
+- **Qué sigue:** Challenge Problems (spy_game, count_primes, print_big), lección 60 y lección 61 (lambda, map, filter).
