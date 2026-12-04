@@ -100,3 +100,20 @@ Sigue: el reto 6 y luego *args y **kwargs.
 - **Qué aprendí:** usar nums[i + 1] para mirar al vecino en una lista, armar textos dentro de un for (paper_doll), if/elif/else con varias condiciones (blackjack) y una variable interruptor True/False (summer_69).
 - **Qué me trabó:** confundí nums[-1] (el último) con nums[i + 1] (el siguiente); en summer_69 le asigné números al interruptor en vez de True/False.
 - **Qué sigue:** Challenge Problems (spy_game, count_primes, print_big), lección 60 y lección 61 (lambda, map, filter).
+
+## Día 23 · jueves 3 dic 2026
+
+**Qué aprendí:**
+- Resolví los Challenge spy_game y count_primes (lección 60).
+- `codigo[0]` mira el primer elemento de la lista, `.pop(0)` lo quita y `len()` cuenta cuántos elementos quedan (no lo que contienen).
+- `range(2, num + 1)` llega hasta `num` incluido, porque range nunca incluye el último número.
+- `contador += 1` guarda la suma; `contador + 1` solo la calcula y se pierde.
+- For anidados: el `if es_primo:` va fuera del `for y`, pero dentro del `for x`.
+
+**Qué me trabó:**
+- Confundir lo que hay dentro de la lista con cuántos elementos tiene (`len(codigo) == 'x'` en vez de `== 1`).
+- Entender por qué range necesita el +1.
+
+**Qué sigue:**
+- Viernes: lección 61 (lambda, map y filter) + mini proyecto del cotizador + README + LinkedIn.
+- Lunes: lección 62 (scope) y Homework (63–64).
